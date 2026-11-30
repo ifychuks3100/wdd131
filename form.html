@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Review</title>
+    <meta name="description" content="Submit a product review by selecting a product, rating its performance, and sharing your experience.">
+    <meta name="author" content="Ifeanyichukwu Chukuji">
     <link rel="stylesheet" href="styles/form-desktop.css">
     <link rel="stylesheet" href="styles/form-mobile.css">
     <script src="scripts/form.js" defer></script>
@@ -19,40 +21,39 @@
 
             <label for="product">Product Name</label>
 
-                <select id="product" name="product" required>
-                    <option value="" disabled selected>
-                        Choose a Product ...
-                    </option>
-                </select>
-
+            <select id="product" name="product" required>
+                <option value="" disabled selected>Select a Product ...</option>
+            </select>
             <fieldset>
                 <legend>Overall Rating</legend>
 
                 <div class="rating">
-                    <label>
+
+                    <label for="rating1">
                         <span>☆</span>
-                        <input type="radio" name="rating" value="1" required>
+                        <input type="radio" id="rating1" name="rating" value="1" required>
                     </label>
 
-                    <label>
+                    <label for="rating2">
                         <span>☆☆</span>
-                        <input type="radio" name="rating" value="2">
+                        <input type="radio" id="rating2" name="rating" value="2" required>
                     </label>
 
-                    <label>
+                    <label for="rating3">
                         <span>☆☆☆</span>
-                        <input type="radio" name="rating" value="3">
+                        <input type="radio" id="rating3" name="rating" value="3" required>
                     </label>
 
-                    <label>
+                    <label for="rating4">
                         <span>☆☆☆☆</span>
-                        <input type="radio" name="rating" value="4">
+                        <input type="radio" id="rating4" name="rating" value="4" required>
                     </label>
 
-                    <label>
+                    <label for="rating5">
                         <span>☆☆☆☆☆</span>
-                        <input type="radio" name="rating" value="5">
+                        <input type="radio" id="rating5" name="rating" value="5" required>
                     </label>
+
                 </div>
             </fieldset>
 
