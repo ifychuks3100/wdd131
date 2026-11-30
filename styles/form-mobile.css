@@ -1,0 +1,31 @@
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    header h1 {
+        font-size: 1.7em;
+    }
+
+    main {
+        margin: 20px 0;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    .rating span {
+        font-size: 1.1em;
+    }
+
+    .rating input {
+        width: 22px;
+        height: 22px;
+    }
+
+    footer {
+        font-size: 1em;
+    }
+}
