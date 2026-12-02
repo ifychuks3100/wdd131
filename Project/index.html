@@ -5,16 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="ChessMate is a beginner-friendly website that teaches chess rules, chess pieces and basic strategies.">
+    <meta name="description"
+        content="ChessMate is a beginner-friendly website that teaches chess rules, chess pieces and basic strategies.">
 
     <meta name="author" content="Ifeanyichukwu Chukuji">
 
     <title>ChessMate | Learn Chess for Beginners</title>
 
-    <link rel="stylesheet" href="Styles/desktop.css">
-    <link rel="stylesheet" href="Styles/mobile.css">
+    <link rel="stylesheet" href="Styles/desktopchess.css">
+    <link rel="stylesheet" href="Styles/mobilechess.css">
 
-    <script src="scripts/siteplan.js" defer></script>
+    <script src="scripts/chess.js" defer></script>
 </head>
 
 <body>
@@ -24,9 +25,9 @@
             <h1>♟ ChessMate</h1>
         </div>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="siteplan.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="pieces.html">Chess Pieces</a></li>
                 <li><a href="strategies.html">Strategies</a></li>
             </ul>
@@ -36,6 +37,7 @@
     <main>
 
         <section class="hero">
+
             <div class="hero-content">
 
                 <h2>Learn Chess. Think Ahead. Play Better.</h2>
@@ -49,6 +51,7 @@
                 <a href="pieces.html" class="button">Start Learning</a>
 
             </div>
+
         </section>
 
         <section class="introduction">
@@ -71,6 +74,7 @@
             <div class="feature-container">
 
                 <article class="feature-card">
+
                     <h3>♟ Chess Pieces</h3>
 
                     <p>
@@ -79,9 +83,11 @@
                     </p>
 
                     <a href="pieces.html">Explore Pieces</a>
+
                 </article>
 
                 <article class="feature-card">
+
                     <h3>♜ Chess Strategies</h3>
 
                     <p>
@@ -90,9 +96,11 @@
                     </p>
 
                     <a href="strategies.html">Explore Strategies</a>
+
                 </article>
 
                 <article class="feature-card">
+
                     <h3>♛ Test Your Knowledge</h3>
 
                     <p>
@@ -101,18 +109,40 @@
                     </p>
 
                     <a href="strategies.html#quiz">Take the Quiz</a>
+
                 </article>
 
             </div>
 
         </section>
 
+        <!-- RANDOM CHESS TIP -->
+
+        <section class="chess-tip-section">
+
+            <h2>Chess Tip of the Day</h2>
+
+            <p id="chess-tip" aria-live="polite">
+                Loading a chess tip...
+            </p>
+
+        </section>
+
     </main>
 
     <footer>
-        <p>&copy; <span id="currentyear"></span> ChessMate | Ifeanyichukwu Chukuji</p>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            ChessMate | Ifeanyichukwu Chukuji
+        </p>
 
         <p>Learn Chess. Think Ahead. Play Better.</p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+
     </footer>
 
 </body>

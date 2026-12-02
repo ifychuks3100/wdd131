@@ -8,7 +8,7 @@
     --background-color: #f7f5ef;
     --card-color: #ffffff;
     --text-color: #292929;
-    --light-text: #777777;
+    --light-text: #595959;
     --border-color: #e5e2d9;
 }
 
@@ -39,6 +39,18 @@ ul {
     list-style: none;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
 
 /* =========================
    HEADER AND NAVIGATION
@@ -52,6 +64,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
 }
 
 .logo h1 {
@@ -71,7 +84,8 @@ nav a {
     transition: color 0.3s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a[aria-current="page"] {
     color: var(--secondary-color);
 }
 
@@ -197,7 +211,7 @@ nav a:hover {
 }
 
 .feature-card a {
-    color: #a77b28;
+    color: #805a16;
     font-weight: bold;
 }
 
@@ -324,18 +338,19 @@ nav a:hover {
 .question {
     background-color: white;
     padding: 25px;
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     margin-bottom: 20px;
 }
 
-.question p {
+.question legend {
     font-weight: bold;
-    margin-bottom: 15px;
+    padding: 0 8px;
 }
 
 .question label {
     display: block;
-    margin-bottom: 10px;
+    margin: 10px 0;
     color: var(--light-text);
     cursor: pointer;
 }
@@ -369,6 +384,69 @@ nav a:hover {
 
 
 /* =========================
+   CHESS TIP SECTION
+========================= */
+
+.chess-tip-section {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 35px 25px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.chess-tip-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.chess-tip-section p {
+    color: var(--light-text);
+    font-size: 17px;
+}
+
+
+/* =========================
+   REFERENCES PAGE
+========================= */
+
+.references-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 8%;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.reference-card {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.reference-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.reference-card p {
+    color: var(--light-text);
+    margin-bottom: 15px;
+}
+
+.reference-card a {
+    color: #805a16;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* =========================
    FOOTER
 ========================= */
 
@@ -383,4 +461,9 @@ footer p {
     font-size: 14px;
     margin: 5px 0;
     color: #d4d4d4;
+}
+
+footer a {
+    color: var(--secondary-color);
+    text-decoration: underline;
 }

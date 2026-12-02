@@ -5,48 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Learn about the six chess pieces, their movements and their values.">
+    <meta name="description"
+        content="Learn about the six chess pieces, their movements and their values.">
 
     <meta name="author" content="Ifeanyichukwu Chukuji">
 
     <title>Chess Pieces | ChessMate</title>
 
-    <link rel="stylesheet" href="Styles/desktop.css">
-    <link rel="stylesheet" href="Styles/mobile.css">
+    <link rel="stylesheet" href="Styles/desktopchess.css">
+    <link rel="stylesheet" href="Styles/mobilechess.css">
 
-    <script src="scripts/siteplan.js" defer></script>
+    <script src="scripts/chess.js" defer></script>
 </head>
 
 <body>
 
     <header>
+
         <div class="logo">
             <h1>♟ ChessMate</h1>
         </div>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="siteplan.html">Home</a></li>
-                <li><a href="pieces.html">Chess Pieces</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pieces.html" aria-current="page">Chess Pieces</a></li>
                 <li><a href="strategies.html">Strategies</a></li>
             </ul>
         </nav>
+
     </header>
 
     <main>
 
         <section class="page-heading">
+
             <h2>Meet the Chess Pieces</h2>
 
             <p>
                 Every chess piece has its own movement and purpose.
                 Let's learn how they work.
             </p>
+
         </section>
 
-        <section class="pieces-container">
+        <section class="pieces-container" aria-label="The six chess pieces">
 
             <article class="piece-card">
+
                 <h3>♔ King</h3>
 
                 <p>
@@ -55,9 +61,11 @@
                 </p>
 
                 <p><strong>Value:</strong> Priceless</p>
+
             </article>
 
             <article class="piece-card">
+
                 <h3>♕ Queen</h3>
 
                 <p>
@@ -67,9 +75,11 @@
                 </p>
 
                 <p><strong>Value:</strong> 9 points</p>
+
             </article>
 
             <article class="piece-card">
+
                 <h3>♖ Rook</h3>
 
                 <p>
@@ -78,9 +88,11 @@
                 </p>
 
                 <p><strong>Value:</strong> 5 points</p>
+
             </article>
 
             <article class="piece-card">
+
                 <h3>♗ Bishop</h3>
 
                 <p>
@@ -89,9 +101,11 @@
                 </p>
 
                 <p><strong>Value:</strong> 3 points</p>
+
             </article>
 
             <article class="piece-card">
+
                 <h3>♘ Knight</h3>
 
                 <p>
@@ -101,9 +115,11 @@
                 </p>
 
                 <p><strong>Value:</strong> 3 points</p>
+
             </article>
 
             <article class="piece-card">
+
                 <h3>♙ Pawn</h3>
 
                 <p>
@@ -113,6 +129,7 @@
                 </p>
 
                 <p><strong>Value:</strong> 1 point</p>
+
             </article>
 
         </section>
@@ -120,7 +137,16 @@
     </main>
 
     <footer>
-        <p>&copy; <span id="currentyear"></span> ChessMate | Ifeanyichukwu Chukuji</p>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            ChessMate | Ifeanyichukwu Chukuji
+        </p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+
     </footer>
 
 </body>

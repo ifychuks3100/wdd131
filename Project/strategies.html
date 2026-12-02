@@ -5,32 +5,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Learn beginner chess strategies, opening principles and basic tactics.">
+    <meta name="description"
+        content="Learn beginner chess strategies, opening principles and basic tactics.">
 
     <meta name="author" content="Ifeanyichukwu Chukuji">
 
     <title>Chess Strategies | ChessMate</title>
 
-    <link rel="stylesheet" href="Styles/desktop.css">
-    <link rel="stylesheet" href="Styles/mobile.css">
+    <link rel="stylesheet" href="Styles/desktopchess.css">
+    <link rel="stylesheet" href="Styles/mobilechess.css">
 
-    <script src="scripts/siteplan.js" defer></script>
+    <script src="scripts/chess.js" defer></script>
 </head>
 
 <body>
 
     <header>
+
         <div class="logo">
             <h1>♟ ChessMate</h1>
         </div>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="siteplan.html">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="pieces.html">Chess Pieces</a></li>
-                <li><a href="strategies.html">Strategies</a></li>
+                <li><a href="strategies.html" aria-current="page">Strategies</a></li>
             </ul>
         </nav>
+
     </header>
 
     <main>
@@ -49,6 +52,7 @@
         <section class="strategies-container">
 
             <article class="strategy-card">
+
                 <h3>1. Control the Centre</h3>
 
                 <p>
@@ -56,36 +60,45 @@
                     Controlling the centre gives your pieces more freedom
                     to move and attack.
                 </p>
+
             </article>
 
             <article class="strategy-card">
+
                 <h3>2. Develop Your Pieces</h3>
 
                 <p>
                     Bring your knights and bishops into the game early.
                     Avoid leaving all your pieces on their starting squares.
                 </p>
+
             </article>
 
             <article class="strategy-card">
+
                 <h3>3. Protect Your King</h3>
 
                 <p>
                     Your king must always be protected.
                     Castling is one way to move your king to a safer position.
                 </p>
+
             </article>
 
             <article class="strategy-card">
+
                 <h3>4. Avoid Losing Pieces</h3>
 
                 <p>
                     Before making a move, check whether your opponent
                     can capture your piece.
                 </p>
+
             </article>
 
         </section>
+
+        <!-- CHESS QUIZ -->
 
         <section class="quiz-section" id="quiz">
 
@@ -95,11 +108,12 @@
 
             <form id="chess-quiz">
 
-                <div class="question">
-                    <p>1. Which chess piece moves in an L-shape?</p>
+                <fieldset class="question">
+
+                    <legend>1. Which chess piece moves in an L-shape?</legend>
 
                     <label>
-                        <input type="radio" name="q1" value="queen">
+                        <input type="radio" name="q1" value="queen" required>
                         Queen
                     </label>
 
@@ -112,13 +126,15 @@
                         <input type="radio" name="q1" value="rook">
                         Rook
                     </label>
-                </div>
 
-                <div class="question">
-                    <p>2. Which piece is the most powerful?</p>
+                </fieldset>
+
+                <fieldset class="question">
+
+                    <legend>2. Which piece is the most powerful?</legend>
 
                     <label>
-                        <input type="radio" name="q2" value="pawn">
+                        <input type="radio" name="q2" value="pawn" required>
                         Pawn
                     </label>
 
@@ -131,13 +147,15 @@
                         <input type="radio" name="q2" value="queen">
                         Queen
                     </label>
-                </div>
 
-                <div class="question">
-                    <p>3. What is the main objective of chess?</p>
+                </fieldset>
+
+                <fieldset class="question">
+
+                    <legend>3. What is the main objective of chess?</legend>
 
                     <label>
-                        <input type="radio" name="q3" value="capture">
+                        <input type="radio" name="q3" value="capture" required>
                         Capture all the opponent's pieces
                     </label>
 
@@ -150,7 +168,8 @@
                         <input type="radio" name="q3" value="queen">
                         Capture the opponent's queen
                     </label>
-                </div>
+
+                </fieldset>
 
                 <button type="submit">Submit Answers</button>
 
@@ -163,7 +182,16 @@
     </main>
 
     <footer>
-        <p>&copy; <span id="currentyear"></span> ChessMate | Ifeanyichukwu Chukuji</p>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            ChessMate | Ifeanyichukwu Chukuji
+        </p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+
     </footer>
 
 </body>
