@@ -337,15 +337,19 @@ nav a[aria-current="page"] {
 
 .question {
     background-color: white;
-    padding: 25px;
+    padding: 30px;
     border: 1px solid var(--border-color);
     border-radius: 8px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
+    
 }
 
 .question legend {
     font-weight: bold;
     padding: 0 8px;
+    background-color: white;
+    border-radius: 8px;
+
 }
 
 .question label {

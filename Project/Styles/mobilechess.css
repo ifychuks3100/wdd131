@@ -84,6 +84,11 @@
         grid-template-columns: 1fr;
     }
 
+    .feature-container{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
     .feature-card,
     .piece-card,
     .strategy-card,
